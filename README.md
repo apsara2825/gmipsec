@@ -1,7 +1,7 @@
 # GMIPSec for OpenWrt
 
 基于 OpenWrt 的国密 IPsec VPN 实现，支持 SM2 / SM3 / SM4。
-
+目前源码暂不开放，有需要提供编译器进行编译期限版本进行验证
 ---
 
 # 项目简介
